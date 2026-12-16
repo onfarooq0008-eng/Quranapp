@@ -1,0 +1,9 @@
+<resources>
+    <color name="desk">#3B2A1E</color>
+    <color name="icon_bg">#1F4D3A</color>
+    <style name="Theme.QuranBook" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/desk</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
